@@ -1,7 +1,7 @@
 import qrcode
 
 url= input(" Enter the URL :").strip()
-file_path= "C:\\Users\\HP\\Desktop\\qrcode.png"
+file_path= input(" Enter the path where you wanna put the image : ")
 
 def qr_gen(url, path):
     qr=qrcode.QRCode()
@@ -11,5 +11,4 @@ def qr_gen(url, path):
     print(" Qrcode was generated!")
     
 qr_gen(url, file_path)
-
 
